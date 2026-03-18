@@ -79,7 +79,7 @@ mysqldump -u root -p my_db > /root/backup.sql
 
 Засах: Өөрт чинь эрх байгаа хавтас руу эсвэл sudo ашиглах.
 
-- Б. Өгөгдлийн сан үүсгээгүй байх (Database not found)
+- Б. Өгөгдлийн сан үүсгээгүй байх  (Database not found)
 Bash
 # Алдаа: Шинэ сервер дээр датаг сэргээх гэтэл "Target database" нь байхгүй байх
 mysql -u root -p new_db < backup.sql
